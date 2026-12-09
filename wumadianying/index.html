@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无马电影免费观看_高清影视在线播放_无马电影网</title>
+<meta name="description" content="无马电影免费观看官方导航，提供高清影视在线播放、影单推荐与观影指南，片源分类清晰、播放流畅，随时随地畅享无马电影免费观看体验。">
+<meta name="keywords" content="无马电影免费观看,高清影视在线播放,免费电影,在线观影,影单推荐">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.wumady.example/">
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f5d9e;
+  --accent:#e8a33d;
+  --accent-soft:#fbe8c6;
+  --ink:#1c2333;
+  --ink-soft:#4a5568;
+  --line:#dde4ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,42,74,.08);
+  --shadow-hover:0 14px 34px rgba(27,42,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--brand)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶栏 */
+.topbar{background:var(--brand);color:#dfe7f5;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar a{color:#dfe7f5}
+.topbar a:hover{color:var(--accent)}
+
+/* 头部导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:1px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:.4rem .6rem;font-size:1.2rem;color:var(--brand);cursor:pointer}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:500;transition:.2s}
+.nav a:hover,.nav a:focus-visible,.nav a.active{background:var(--accent-soft);color:var(--brand)}
+.header-actions{display:flex;gap:.5rem;align-items:center}
+.btn{display:inline-block;border:none;cursor:pointer;border-radius:10px;padding:.55rem 1.1rem;font-size:.92rem;font-weight:600;font-family:inherit;transition:.2s;text-align:center}
+.btn-primary{background:var(--brand-2);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand);color:#fff;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);color:var(--brand-2)}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#16233d 0%,#1b2a4a 45%,#2f5d9e 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(232,163,61,.28),transparent 45%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{color:#fff}
+.hero h1 .hl{color:var(--accent)}
+.hero p{color:#d6e0f0;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.28rem .85rem;font-size:.85rem;color:#e6edf8}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-cta .btn-primary{background:var(--accent);color:#241a05}
+.hero-cta .btn-primary:hover,.hero-cta .btn-primary:focus-visible{background:#f2b552;color:#241a05}
+.hero-cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-cta .btn-ghost:hover,.hero-cta .btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.hero-panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px)}
+.hero-panel h2{color:#fff;font-size:1.05rem;margin-bottom:.8rem}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-list li{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;color:#d6e0f0;border-bottom:1px dashed rgba(255,255,255,.16);padding-bottom:.5rem}
+.hero-list li:last-child{border-bottom:none;padding-bottom:0}
+.hero-list .num{color:var(--accent);font-weight:700}
+
+/* section 通用 */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:720px;margin-bottom:1.8rem}
+.sec-head .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);background:var(--accent-soft);border-radius:999px;padding:.18rem .8rem;margin-bottom:.7rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.35rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe6f1}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(27,42,74,.86);color:#fff;font-size:.75rem;padding:.15rem .6rem;border-radius:6px;font-weight:600}
+.score{position:absolute;bottom:.6rem;right:.6rem;background:var(--accent);color:#241a05;font-size:.8rem;font-weight:800;padding:.1rem .5rem;border-radius:6px}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.3rem}
+.like-btn{background:none;border:1px solid var(--line);border-radius:8px;padding:.2rem .6rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.like-btn:hover,.like-btn:focus-visible{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a10;font-weight:700}
+
+/* 列表 + 侧栏 */
+.two-col{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rank}
+.rank-list li{display:flex;gap:.9rem;align-items:center;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.rank-list li:last-child{border-bottom:none}
+.rank-no{flex:0 0 30px;height:30px;border-radius:8px;background:var(--accent-soft);color:#8a5a10;display:grid;place-items:center;font-weight:800;font-size:.9rem;counter-increment:rank}
+.rank-list li:nth-child(-n+3) .rank-no{background:var(--brand-2);color:#fff}
+.rank-title{font-weight:600;font-size:.95rem}
+.rank-sub{font-size:.8rem;color:var(--ink-soft)}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.side-card h3{font-size:1rem;margin-bottom:.7rem}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem}
+.side-card li{margin-bottom:.4rem}
+
+/* 搜索 */
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{flex:1;min-width:200px;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);font-family:inherit;font-size:.92rem;background:#fff}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin:-.6rem 0 1.2rem;min-height:1.4em}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 时间轴 */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--accent);padding-left:1.3rem}
+.timeline li{position:relative;padding-bottom:1.3rem}
+.timeline li::before{content:"";position:absolute;left:-1.65rem;top:.6rem;width:11px;height:11px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent)}
+.timeline strong{display:block;color:var(--brand)}
+.timeline span{font-size:.82rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:600;color:var(--brand);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover,.faq-q:focus-visible{background:#f0f4fa;outline:none}
+.faq-q .ico{transition:transform .25s;color:var(--accent);font-weight:800;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:360px;padding-bottom:1rem}
+
+/* 评论 */
+.comment-item{border-bottom:1px solid var(--line);padding:1rem 0;display:flex;gap:.9rem}
+.avatar{flex:0 0 42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800}
+.comment-body strong{font-size:.92rem;color:var(--brand)}
+.comment-body time{font-size:.78rem;color:var(--ink-soft);margin-left:.5rem}
+.comment-body p{font-size:.9rem;margin:.3rem 0 0;color:var(--ink-soft)}
+.comment-more{background:none;border:1px dashed var(--line);border-radius:10px;width:100%;padding:.6rem;margin-top:1rem;font-family:inherit;font-size:.9rem;color:var(--brand-2);cursor:pointer;transition:.2s}
+.comment-more:hover,.comment-more:focus-visible{background:#eef3fb;border-color:var(--brand-2)}
+.hidden-comments{display:none}
+.hidden-comments.show{display:block}
+
+/* 订阅/CTA */
+.cta-band{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#d6e0f0;margin:0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:160px;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;padding:.6rem .9rem;font-family:inherit}
+.sub-form input::placeholder{color:#c9d6ea}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.sub-form .btn{background:var(--accent);color:#241a05}
+.sub-form .btn:hover,.sub-form .btn:focus-visible{background:#f2b552}
+
+/* 页脚 */
+.site-footer{background:#13203a;color:#b9c6dc;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b9c6dc}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa0bd}
+
+/* 回到顶部 & toast */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand-2);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover,#toTop:focus-visible{background:var(--brand)}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;max-width:90vw}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem .8rem;gap:.15rem}
+  .nav a{padding:.6rem .8rem}
+  .header-actions .btn-ghost{display:none}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>无马电影免费观看 · 高清影视在线播放导航站</span>
+    <span id="todayText">今日更新片单已上架</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="无马电影免费观看首页">
+      <span class="logo-mark" aria-hidden="true">无</span>
+      <span>无马电影免费观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#ranking">热度排行</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="copyLink" type="button">复制链接</button>
+      <a class="btn btn-primary" href="#picks">开始观影</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">无马电影免费观看，<span class="hl">高清影视在线播放</span>一站式片单</h1>
+        <p>无马电影免费观看聚合院线新片、经典佳作与口碑剧集，按类型、年代与热度精细分类。页面即开即用，播放路径清晰，帮助你在碎片时间里快速找到值得看的作品。</p>
+        <ul class="hero-tags">
+          <li>高清片源</li>
+          <li>每日更新</li>
+          <li>多端适配</li>
+          <li>片单精选</li>
+          <li>分类检索</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="今日热播速览">
+        <h2>今日热播速览</h2>
+        <ul class="hero-list">
+          <li><span>《长风入海》剧情长片</span><span class="num">9.4</span></li>
+          <li><span>《雾港迷踪》悬疑系列</span><span class="num">9.2</span></li>
+          <li><span>《山海之间》纪录影像</span><span class="num">9.1</span></li>
+          <li><span>《夜行列车》都市情感</span><span class="num">8.9</span></li>
+          <li><span>《归途有光》家庭题材</span><span class="num">8.8</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选片单</span>
+        <h2 id="picksTitle">无马电影免费观看精选片单</h2>
+        <p>围绕无马电影免费观看的核心体验，我们从剧情、悬疑、纪录、家庭与都市五个方向整理片单。每部作品都附有简介与看点提示，点击标签可快速筛选，找到与你当下心情匹配的那一部。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="片单类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="纪录" type="button">纪录</button>
+        <button class="chip" data-filter="家庭" type="button">家庭</button>
+        <button class="chip" data-filter="都市" type="button">都市</button>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="filmSearch">搜索片名或类型</label>
+        <input type="search" id="filmSearch" placeholder="搜索片名、类型或关键词，如“悬疑”“长风”">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-cat="剧情">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看剧情长片长风入海影院观影画面" loading="lazy" width="800" height="450">
+            <span class="badge">剧情</span>
+            <span class="score">9.4</span>
+          </div>
+          <div class="card-body">
+            <h3>长风入海</h3>
+            <p>一部关于远行与归来的剧情长片，以海岸小城为背景，讲述两代人在潮汐之间的选择与和解，画面克制、情绪饱满。</p>
+            <div class="card-meta">
+              <span>2026 · 剧情长片</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看悬疑系列雾港迷踪雨夜街景" loading="lazy" width="800" height="450">
+            <span class="badge">悬疑</span>
+            <span class="score">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港迷踪</h3>
+            <p>港口城市接连出现离奇失踪案，一名记者与退休警探联手追查，线索层层反转，节奏紧凑而不失人文关怀。</p>
+            <div class="card-meta">
+              <span>2026 · 悬疑系列</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">216</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看纪录影像山海之间雪山航拍" loading="lazy" width="800" height="450">
+            <span class="badge">纪录</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>记录高原与海岸两端的普通人家，用四季流转串联起自然与人的关系，适合在安静的夜晚完整观看。</p>
+            <div class="card-meta">
+              <span>2025 · 纪录影像</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">94</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看都市情感夜行列车城市夜景" loading="lazy" width="800" height="450">
+            <span class="badge">都市</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行列车</h3>
+            <p>深夜列车上的九段相遇，拼出都市人的孤独与温柔。台词细腻，适合喜欢慢节奏情感叙事的观众。</p>
+            <div class="card-meta">
+              <span>2026 · 都市情感</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看家庭题材归途有光回家路上" loading="lazy" width="800" height="450">
+            <span class="badge">家庭</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>归途有光</h3>
+            <p>父亲退休后执意回乡修一座老屋，女儿从不解到同行。故事平实，却在细节里藏着许多共情的瞬间。</p>
+            <div class="card-meta">
+              <span>2025 · 家庭题材</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">141</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看剧情片南方来信老城戏院" loading="lazy" width="800" height="450">
+            <span class="badge">剧情</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>南方来信</h3>
+            <p>小城戏院即将拆除，放映员与常客们在最后一晚放了一部旧片。关于记忆与告别，适合与老友一起看。</p>
+            <div class="card-meta">
+              <span>2025 · 剧情长片</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看悬疑片暗河回声影院放映厅" loading="lazy" width="800" height="450">
+            <span class="badge">悬疑</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>暗河回声</h3>
+            <p>一桩旧案因匿名信件重启，调查者渐渐发现证词之间存在微妙的缝隙。结构精巧，结尾留有余味。</p>
+            <div class="card-meta">
+              <span>2026 · 悬疑系列</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="无马电影免费观看纪录片四季牧歌草原自然风光" loading="lazy" width="800" height="450">
+            <span class="badge">纪录</span>
+            <span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>四季牧歌</h3>
+            <p>跟随三户牧人家走过一整年，镜头平视、解说克制，把时间还给画面。适合作为周末的慢影像选择。</p>
+            <div class="card-meta">
+              <span>2025 · 纪录影像</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-num">76</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="search-hint" id="emptyHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">怎样安排一次顺畅的无马电影免费观看</h2>
+        <p>好的观影体验往往来自细节：设备、时段、片长与心情。以下三个步骤帮助你把「无马电影免费观看」变成一件轻松、有节奏的日常小事。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>第一步：先定主题，再挑片长</h3>
+          <p>如果只有零散时间，建议选择 45 至 60 分钟的纪录影像或单元剧；如果晚上完整空闲，再考虑 100 分钟以上的剧情长片。无马电影免费观看的片单按类型和时长做了分区，先想清楚要「放松」还是「沉浸」，筛选效率会高很多。</p>
+          <h3>第二步：关注画质与音轨信息</h3>
+          <p>同一部作品在不同设备上的观感差异明显。手机与平板适合通勤时的短篇内容，电视与投影更适合画面层次丰富的剧情片。观看前留意片源标注的画质与音轨信息，能避免中途切换带来的打断。</p>
+          <h3>第三步：留出十分钟消化情绪</h3>
+          <p>不少观众看完好片会立刻刷下一部，其实留十分钟整理感受更划算。可以把喜欢的台词记下来，或者到本页下方的评论区写两句短评。无马电影免费观看不仅是一个入口，也希望成为你整理观影记忆的地方。</p>
+          <h3>关于片源更新的节奏</h3>
+          <p>片单通常在每日上午与傍晚两个时段更新，热播作品会在页面顶部速览区优先展示。若你关注某个类型，可以在精选片单区使用筛选标签订阅自己喜欢的题材，不必反复翻页寻找。</p>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>观影小贴士</h3>
+            <ul>
+              <li>长时间观看建议每 45 分钟起身活动。</li>
+              <li>夜间观看可开启设备的护眼模式。</li>
+              <li>使用耳机时音量控制在舒适的六成左右。</li>
+              <li>与家人同看时优先选择家庭题材片单。</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>时段建议</h3>
+            <ul>
+              <li>清晨：短篇纪录或人文访谈</li>
+              <li>午后：轻喜剧与都市情感</li>
+              <li>傍晚：家庭题材与成长故事</li>
+              <li>深夜：悬疑与剧情长片</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热度排行 -->
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热度排行</span>
+        <h2 id="rankTitle">本周无马电影免费观看热度排行</h2>
+        <p>排行依据站内浏览、收藏与完播率综合计算，每周更新一次。榜单前列多为节奏明快、口碑稳定的作品，适合第一次进入无马电影免费观看的观众作为起点。</p>
+      </div>
+      <div class="two-col">
+        <ol class="rank-list">
+          <li>
+            <span class="rank-no" aria-hidden="true">1</span>
+            <div><div class="rank-title">雾港迷踪</div><div class="rank-sub">悬疑系列 · 更新至第六集 · 完播率 82%</div></div>
+          </li>
+          <li>
+            <span class="rank-no" aria-hidden="true">2</span>
+            <div><div class="rank-title">长风入海</div><div class="rank-sub">剧情长片 · 112 分钟 · 收藏 4.1 万</div></div>
+          </li>
+          <li>
+            <span class="rank-no" aria-hidden="true">3</span>
+            <div><div class="rank-title">夜行列车</div><div class="rank-sub">都市情感 · 单元剧 · 完播率 78%</div></div>
+          </li>
+          <li>
+            <span class="rank-no" aria-hidden="true">4</span>
+            <div><div class="rank-title">山海之间</div><div class="rank-sub">纪录影像 · 四季合辑 · 收藏 2.6 万</div></div>
+          </li>
+          <li>
+            <span class="rank-no" aria-hidden="true">5</span>
+            <div><div class="rank-title">归途有光</div><div class="rank-sub">家庭题材 · 98 分钟 · 完播率 74%</div></div>
+          </li>
+          <li>
+            <span class="rank-no" aria-hidden="true">6</span>
+            <div><div class="rank-title">暗河回声</div><div class="rank-sub">悬疑系列 · 更新至第四集 · 收藏 1.9 万</div></div>
+          </li>
+        </ol>
+        <aside>
+          <div class="side-card">
+            <h3>榜单说明</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0">热度由浏览、收藏、完播三项加权计算，数据每日零点汇总。新上架作品设有三天观察期，避免短时流量影响排名。</p>
+          </div>
+          <div class="side-card">
+            <h3>编辑推荐</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0">本周编辑推荐《山海之间》第二季，镜头语言较第一季更成熟，适合在周末完整观看。无马电影免费观看将持续补充幕后花絮与创作手记。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">站内数据</span>
+        <h2 id="dataTitle">一份持续生长的观影档案</h2>
+        <p>无马电影免费观看的内容团队按周整理片单与资讯，以下数据反映近一年的更新与使用情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,860+</strong><span>收录作品条目</span></div>
+        <div class="stat"><strong>36</strong><span>每周更新片单</span></div>
+        <div class="stat"><strong>120 万</strong><span>年度观影人次</span></div>
+        <div class="stat"><strong>4.8 / 5</strong><span>观众综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2 id="newsTitle">近期影视动态与片单观察</h2>
+        <p>关注行业动向，也是提升选片效率的方式。以下内容围绕近期片单、创作趋势与观看习惯展开。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <ul class="timeline">
+            <li>
+              <strong>冬季片单上新：家庭与成长题材占比提升</strong>
+              <span>2026/11/28</span>
+              <p>临近岁末，温情与成长题材的观看时长明显上升。无马电影免费观看在本月片单中增加了家庭题材比例，并补充了幕后创作手记，方便观众理解作品背景。</p>
+            </li>
+            <li>
+              <strong>短篇纪录影像成为通勤时段新选择</strong>
+              <span>2026/11/20</span>
+              <p>20 至 35 分钟的纪录短片在移动端完播率较高，内容多聚焦手艺、自然与城市日常。片单据此新增「通勤可看」标签，减少选择成本。</p>
+            </li>
+            <li>
+              <strong>悬疑系列化创作持续升温</strong>
+              <span>2026/11/12</span>
+              <p>多部悬疑作品采用单元结构推进主线，观众可以按集观看，也可连看获得完整解谜体验。站内已为相关作品增加「剧集结构」说明，帮助安排观看节奏。</p>
+            </li>
+            <li>
+              <strong>完结率与片长关系：90 分钟区间表现最佳</strong>
+              <span>2026/11/05</span>
+              <p>从站内数据看，90 至 110 分钟的剧情长片完播率相对稳定，过长片长在移动端更易中断。片单排序时已参考这一规律，为不同时段观众提供更合适的推荐。</p>
+            </li>
+          </ul>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>关键词速览</h3>
+            <ul>
+              <li>无马电影免费观看：片单与观影入口</li>
+              <li>高清影视在线播放：画质与音轨说明</li>
+              <li>影单推荐：按类型与时长的组合</li>
+              <li>观影指南：设备、时段与节奏建议</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>编辑手记</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0">内容团队每周四整理当周片单与观看数据。如果你希望某类题材被纳入推荐，可以在页面下方评论区留下建议。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观众短评</span>
+        <h2 id="commentTitle">他们这样聊无马电影免费观看</h2>
+        <p>来自不同设备的观众留下了自己的观影记录。以下为部分公开短评，仅代表个人观感。</p>
+      </div>
+      <div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="comment-body">
+            <strong>林间风</strong><time datetime="2026-11-29">2026/11/29</time>
+            <p>片单分类很清晰，按类型筛选后在手机上速度也不错。《雾港迷踪》看了三集，节奏把握得很好。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div class="comment-body">
+            <strong>周末放映员</strong><time datetime="2026-11-26">2026/11/26</time>
+            <p>喜欢《山海之间》的镜头，安静但不沉闷。无马电影免费观看的纪录分区做得比较克制，没有过多弹窗打扰。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div class="comment-body">
+            <strong>陈小满</strong><time datetime="2026-11-22">2026/11/22</time>
+            <p>通勤时段看短篇纪录刚刚好，建议再加一个时长筛选。整体体验顺畅，片源更新时间也比较规律。</p>
+          </div>
+        </div>
+        <div class="hidden-comments" id="moreComments">
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div class="comment-body">
+              <strong>河流与月</strong><time datetime="2026-11-18">2026/11/18</time>
+              <p>家庭题材那组片单很对味，陪父母看了《归途有光》，中间好几处都很安静，适合慢慢看。</p>
+            </div>
+          </div>
+          <div class="comment-item">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div class="comment-body">
+              <strong>许一段光影</strong><time datetime="2026-11-15">2026/11/15</time>
+              <p>希望片单能加一个“看完推荐”入口，有时候看完一部想接着找同类型的作品。</p>
+            </div>
+          </div>
+        </div>
+        <button class="comment-more" id="moreCommentsBtn" type="button" aria-expanded="false">展开更多短评</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于无马电影免费观看的常见疑问</h2>
+        <p>整理观众最常提到的几个问题，若仍有疑问，可以在评论区留言，内容团队会定期汇总答复。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>无马电影免费观看的片单更新频率是怎样的？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>片单一般在每日上午与傍晚两个时段更新，热播作品会同步出现在首页速览区。每周四会汇总当周新增与下架条目，方便你集中查看变化。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>在手机上观看需要注意什么？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>建议使用稳定的网络环境，并开启设备的护眼模式。页面已针对移动端做自适应布局，横屏与竖屏均可浏览，片单卡片会自动调整排列。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如何快速找到某一种类型的作品？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>在精选片单区使用类型筛选标签，或在搜索框中输入片名与关键词，页面会即时给出筛选结果，无需跳转。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>喜欢某部作品可以收藏吗？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>片单卡片上的点赞按钮会记录你的偏好，再次访问时按钮状态会同步保留。收藏与点赞均为前端本地状态，刷新后仍可查看当前设备的操作记录。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>页面上的评分是怎么来的？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>评分由站内观众评分、完播率与编辑评估综合计算，保留一位小数。分值主要用于辅助排序，不构成对作品的绝对评价。</p></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">订阅每周片单提醒</h2>
+          <p>留下常用邮箱，每周收到一次片单更新摘要。我们只发送整理好的观看建议，不打扰你的日常。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" required>
+          <button class="btn" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>无马电影免费观看</h3>
+        <p>一个以片单为核心的观影导航页。我们整理无马电影免费观看相关的类型分区、高清影视在线播放说明与每周资讯，帮助你更快找到想看的内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#ranking">热度排行</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul>
+          <li><a href="#picks">剧情长片</a></li>
+          <li><a href="#picks">悬疑系列</a></li>
+          <li><a href="#picks">纪录影像</a></li>
+          <li><a href="#picks">家庭题材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">编辑手记</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+        <p style="margin:.6rem 0 0;font-size:.82rem;color:#8fa0bd">本页内容为站内整理，片单与评分为展示用数据。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 无马电影免费观看 · 高清影视在线播放导航</span>
+      <span>更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  // 导航高亮
+  var navLinks = mainNav ? mainNav.querySelectorAll('a[href^="#"]') : [];
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ fallbackCopy(url); });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var filmSearch = document.getElementById('filmSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var cards = document.querySelectorAll('#filmGrid .card');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = filmSearch ? filmSearch.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchText = (!q || text.indexOf(q) !== -1 || cat.toLowerCase().indexOf(q) !== -1);
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyHint){
+      emptyHint.textContent = visible === 0 ? '没有找到匹配的作品，试试更换关键词或选择“全部”。' : '';
+    }
+    if(searchHint){
+      if(q){ searchHint.textContent = '正在搜索“' + filmSearch.value.trim() + '”，共找到 ' + visible + ' 部作品。'; }
+      else { searchHint.textContent = '当前共展示 ' + visible + ' 部作品。'; }
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){ searchBtn.addEventListener('click', applyFilter); }
+  if(filmSearch){
+    filmSearch.addEventListener('input', applyFilter);
+    filmSearch.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  // 评论展开
+  var moreBtn = document.getElementById('moreCommentsBtn');
+  var moreComments = document.getElementById('moreComments');
+  if(moreBtn && moreComments){
+    moreBtn.addEventListener('click', function(){
+      var shown = moreComments.classList.toggle('show');
+      moreBtn.setAttribute('aria-expanded', shown ? 'true' : 'false');
+      moreBtn.textContent = shown ? '收起短评' : '展开更多短评';
+    });
+  }
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      if(email && email.value.trim()){
+        showToast('订阅成功，我们会在每周四发送片单摘要');
+        subForm.reset();
+      } else {
+        showToast('请填写有效的邮箱地址');
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  // 今日文案
+  var todayText = document.getElementById('todayText');
+  if(todayText){
+    todayText.textContent = '2026年12月3日 · 今日片单已更新';
+  }
+
+  applyFilter();
+
+  // JSON-LD 结构化数据（静态写入，此处无需执行）
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "无马电影免费观看",
+  "alternateName": "无马电影免费观看导航站",
+  "url": "https://www.wumady.example/",
+  "description": "无马电影免费观看官方导航，提供高清影视在线播放、影单推荐与观影指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wumady.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "无马电影免费观看",
+    "url": "https://www.wumady.example/"
+  }
+}
+</script>
+
+</body>
+                      </html>
